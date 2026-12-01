@@ -1,5 +1,8 @@
 # AgroTech Solutions 🌱
 
+# Integrante
+Octavio Henrique
+
 ## Sobre o projeto
 Projeto desenvolvido para a disciplina de Banco de Dados, com o objetivo de analisar dados de vendas agrícolas utilizando SQL.
 
@@ -17,5 +20,4 @@ Projeto desenvolvido para a disciplina de Banco de Dados, com o objetivo de anal
 ## Indicadores (KPIs)
 O projeto apresenta 10 indicadores de desempenho, destacando os 3 mais relevantes para a tomada de decisão.
 
-## Autor
-Estudante de Análise e Desenvolvimento de Sistemas (ADS).
+
