@@ -1,7 +1,7 @@
 # AgroTech Solutions 🌱
 
 # Integrante
-Octavio Henrique
+Octavio Henrique - Matéria: Banco de Dados - Professor: Lucas
 
 ## Sobre o projeto
 Projeto desenvolvido para a disciplina de Banco de Dados, com o objetivo de analisar dados de vendas agrícolas utilizando SQL.
